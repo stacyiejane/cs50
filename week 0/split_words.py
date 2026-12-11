@@ -1,0 +1,6 @@
+sentence = input("Say something: ").strip()
+words = sentence.split()
+print("Word list:", words)
+print("Word count:", len(words))
+print("Split by commas:", sentence.split(","))
+print("Split only once:", sentence.split(" ", 1))
