@@ -5,4 +5,3 @@ class Student:
 
 stacy = Student("Stacy Jane", "AI Engineer")
 print(stacy.name)
-print(stacy.goal)
